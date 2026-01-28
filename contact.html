@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Recipe Kitchen. Send us your questions, feedback, or recipe suggestions. We'd love to hear from you!">
+  <meta name="keywords" content="contact, email, feedback, recipe suggestion, inquiry">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourdomain.com/contact.html">
+  <meta property="og:title" content="Contact Us - Recipe Kitchen">
+  <meta property="og:description" content="Contact Recipe Kitchen. Send us your questions, feedback, or recipe suggestions.">
+  <meta property="og:image" content="https://yourdomain.com/images/og-contact.jpg">
+  
+  <title>Contact Us - Recipe Kitchen</title>
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Structured Data - Organization Contact -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Recipe Kitchen",
+    "description": "Recipe website with cooking guides and delicious recipes",
+    "url": "https://yourdomain.com",
+    "email": "info@recipekitchen.com",
+    "contactType": "Customer Service"
+  }
+  </script>
+</head>
+<body>
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Recipe Kitchen</a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="guide.html">How-To Guide</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="hero" style="padding: 3rem 2rem;">
+    <div class="container">
+      <h1 style="font-size: 2.5rem; color: #2c3e50; margin-bottom: 0.5rem;">Get In Touch</h1>
+      <p style="color: #666; font-size: 1rem;">Have a question or suggestion? We'd love to hear from you!</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; max-width: 1000px; margin: 0 auto;">
+        
+        <!-- CONTACT FORM -->
+        <div>
+          <h2 style="font-size: 1.8rem; color: #2c3e50; margin-bottom: 1.5rem;">Send us a Message</h2>
+          
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name" style="display: block; margin-bottom: 0.5rem; font-weight: 500; color: #2c3e50;">Name</label>
+              <input 
+                type="text" 
+                id="name"
+                name="name" 
+                placeholder="Your full name"
+                required
+                style="padding: 0.9rem; border: 1px solid #ddd; border-radius: 4px; font-size: 1rem; width: 100%; font-family: inherit; transition: border-color 0.3s ease;"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="email" style="display: block; margin-bottom: 0.5rem; font-weight: 500; color: #2c3e50;">Email</label>
+              <input 
+                type="email" 
+                id="email"
+                name="email" 
+                placeholder="your@email.com"
+                required
+                style="padding: 0.9rem; border: 1px solid #ddd; border-radius: 4px; font-size: 1rem; width: 100%; font-family: inherit; transition: border-color 0.3s ease;"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="subject" style="display: block; margin-bottom: 0.5rem; font-weight: 500; color: #2c3e50;">Subject</label>
+              <select 
+                id="subject"
+                name="subject"
+                required
+                style="padding: 0.9rem; border: 1px solid #ddd; border-radius: 4px; font-size: 1rem; width: 100%; font-family: inherit; transition: border-color 0.3s ease; background-color: #fff;"
+              >
+                <option value="">Select a subject...</option>
+                <option value="general">General Inquiry</option>
+                <option value="recipe">Recipe Suggestion</option>
+                <option value="feedback">Feedback</option>
+                <option value="collaboration">Collaboration</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message" style="display: block; margin-bottom: 0.5rem; font-weight: 500; color: #2c3e50;">Message</label>
+              <textarea 
+                id="message"
+                name="message" 
+                placeholder="Your message here..."
+                rows="5"
+                required
+                style="padding: 0.9rem; border: 1px solid #ddd; border-radius: 4px; font-size: 1rem; width: 100%; font-family: inherit; resize: vertical; transition: border-color 0.3s ease;"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="cta-button" style="width: 100%; margin-bottom: 1rem;">Send Message</button>
+            <div id="formMessage" class="form-message"></div>
+          </form>
+        </div>
+
+        <!-- CONTACT INFO -->
+        <div>
+          <h2 style="font-size: 1.8rem; color: #2c3e50; margin-bottom: 1.5rem;">Contact Information</h2>
+          
+          <div style="background-color: #f9f9f9; padding: 1.5rem; border-radius: 4px; margin-bottom: 1.5rem;">
+            <h4 style="color: #2c3e50; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+              ✉️ Email
+            </h4>
+            <p style="color: #666; margin-bottom: 1rem;">
+              <a href="mailto:info@recipekitchen.com" style="color: #d4a574; text-decoration: none;">info@recipekitchen.com</a>
+            </p>
+          </div>
+
+          <div style="background-color: #f9f9f9; padding: 1.5rem; border-radius: 4px; margin-bottom: 1.5rem;">
+            <h4 style="color: #2c3e50; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+              📱 Response Time
+            </h4>
+            <p style="color: #666;">
+              We typically respond to inquiries within 24-48 hours during business days.
+            </p>
+          </div>
+
+          <div style="background-color: #f9f9f9; padding: 1.5rem; border-radius: 4px; margin-bottom: 1.5rem;">
+            <h4 style="color: #2c3e50; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem;">
+              🌍 Follow Us
+            </h4>
+            <p style="color: #666; margin-bottom: 1rem;">
+              Connect with us on social media for daily recipes and cooking tips.
+            </p>
+            <div style="display: flex; gap: 1rem;">
+              <a href="#" style="color: #d4a574; text-decoration: none; font-weight: 600;">Facebook</a>
+              <a href="#" style="color: #d4a574; text-decoration: none; font-weight: 600;">Instagram</a>
+              <a href="#" style="color: #d4a574; text-decoration: none; font-weight: 600;">Twitter</a>
+            </div>
+          </div>
+
+          <div style="background-color: #f0ebe5; padding: 1.5rem; border-radius: 4px;">
+            <h4 style="color: #2c3e50; margin-bottom: 0.5rem;">💌 Newsletter</h4>
+            <p style="color: #666; margin-bottom: 1rem;">
+              Subscribe to our newsletter for exclusive recipes and cooking updates delivered weekly.
+            </p>
+            <form class="newsletter-form" style="margin: 0;">
+              <div class="form-group" style="gap: 0.5rem;">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+              </div>
+              <div class="form-message"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section style="background-color: #fafafa; padding: 4rem 0; margin-top: 4rem;">
+    <div class="container">
+      <h2 class="section-title">Quick Answers</h2>
+      <p class="section-subtitle">Can't find your answer? Check out our FAQ page</p>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+        <div style="background: #fff; padding: 1.5rem; border-radius: 4px; border: 1px solid #eee;">
+          <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">How quickly do you respond?</h4>
+          <p style="color: #666; line-height: 1.6;">Most inquiries are answered within 24-48 hours on business days.</p>
+        </div>
+        
+        <div style="background: #fff; padding: 1.5rem; border-radius: 4px; border: 1px solid #eee;">
+          <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Can I share my recipes?</h4>
+          <p style="color: #666; line-height: 1.6;">Yes! We'd love to feature your recipes. Send them to us with your contact info.</p>
+        </div>
+        
+        <div style="background: #fff; padding: 1.5rem; border-radius: 4px; border: 1px solid #eee;">
+          <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Do you offer consultations?</h4>
+          <p style="color: #666; line-height: 1.6;">Contact us to discuss custom meal planning or special projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Recipe Kitchen</h4>
+        <p>Your go-to destination for simple, delicious recipes and cooking techniques.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="recipes.html">Recipes</a></li>
+          <li><a href="guide.html">How-To Guide</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Subscribe</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Recipe Kitchen. All rights reserved. | Crafted with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

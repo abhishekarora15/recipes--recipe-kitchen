@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse our collection of delicious, easy-to-follow recipes. From quick weeknight meals to elegant dinner party dishes.">
+  <meta name="keywords" content="recipes, cooking, food, meal ideas, easy recipes">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourdomain.com/recipes.html">
+  <meta property="og:title" content="Recipes - Recipe Kitchen">
+  <meta property="og:description" content="Browse our collection of delicious, easy-to-follow recipes.">
+  <meta property="og:image" content="https://yourdomain.com/images/og-recipes.jpg">
+  
+  <title>Recipes - Recipe Kitchen</title>
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Structured Data - Recipe Collection -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Recipe Collection",
+    "description": "Browse our collection of delicious, easy-to-follow recipes"
+  }
+  </script>
+</head>
+<body>
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Recipe Kitchen</a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="guide.html">How-To Guide</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="hero" style="padding: 3rem 2rem;">
+    <div class="container">
+      <h1 style="font-size: 2.5rem; color: #2c3e50; margin-bottom: 0.5rem;">Our Recipes</h1>
+      <p style="color: #666; font-size: 1rem;">Discover a variety of delicious recipes for every occasion and skill level.</p>
+    </div>
+  </section>
+
+  <!-- RECIPES SECTION -->
+  <section id="recipes">
+    <div class="container">
+      <h2 class="section-title">Featured Recipes</h2>
+      
+      <div class="recipe-grid">
+        <!-- Recipe 1: Pasta Carbonara -->
+        <div class="recipe-card" id="carbonara">
+          <div class="recipe-card-image">
+            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #f5d5b8 0%, #f0ebe5 100%); display: flex; align-items: center; justify-content: center; color: #999;">
+              [Pasta Image]
+            </div>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Classic Pasta Carbonara</h3>
+            <div class="recipe-meta">
+              <span>⏱️ 20 mins</span>
+              <span>👥 4 servings</span>
+              <span>⭐ Easy</span>
+            </div>
+            <p>Traditional Italian pasta with creamy egg sauce, pancetta, and pecorino cheese. A timeless favorite.</p>
+            <a href="#" onclick="toggleRecipeDetails(event)">View Full Recipe →</a>
+            
+            <div class="recipe-details" style="display: none; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #eee;">
+              <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Ingredients:</h4>
+              <ul style="list-style: none; margin-bottom: 1.5rem;">
+                <li>• 400g spaghetti or linguine</li>
+                <li>• 200g pancetta, diced</li>
+                <li>• 4 large eggs</li>
+                <li>• 100g Pecorino Romano cheese</li>
+                <li>• Salt and black pepper to taste</li>
+                <li>• Fresh parsley (optional)</li>
+              </ul>
+              
+              <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Instructions:</h4>
+              <ol style="margin-left: 1.5rem; margin-bottom: 1rem;">
+                <li>Cook pasta in salted boiling water until al dente.</li>
+                <li>While pasta cooks, fry pancetta until crispy.</li>
+                <li>Whisk eggs with grated Pecorino and black pepper.</li>
+                <li>Drain pasta, reserving 1 cup pasta water.</li>
+                <li>Toss hot pasta with pancetta and its fat.</li>
+                <li>Remove from heat and mix in egg mixture quickly.</li>
+                <li>Add pasta water gradually to reach desired consistency.</li>
+                <li>Serve immediately with extra cheese and pepper.</li>
+              </ol>
+              
+              <p><strong>Pro Tip:</strong> Keep the pasta hot but don't let the eggs scramble. Work quickly!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe 2: Grilled Lemon Herb Chicken -->
+        <div class="recipe-card" id="lemon-chicken">
+          <div class="recipe-card-image">
+            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #f8d7da 0%, #f0ebe5 100%); display: flex; align-items: center; justify-content: center; color: #999;">
+              [Chicken Image]
+            </div>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Grilled Lemon Herb Chicken</h3>
+            <div class="recipe-meta">
+              <span>⏱️ 30 mins</span>
+              <span>👥 6 servings</span>
+              <span>⭐ Easy</span>
+            </div>
+            <p>Juicy grilled chicken breast with fresh lemon and herbs. Perfect for weeknight dinners or meal prep.</p>
+            <a href="#" onclick="toggleRecipeDetails(event)">View Full Recipe →</a>
+            
+            <div class="recipe-details" style="display: none; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #eee;">
+              <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Ingredients:</h4>
+              <ul style="list-style: none; margin-bottom: 1.5rem;">
+                <li>• 6 chicken breasts (about 200g each)</li>
+                <li>• 3 lemons, juiced</li>
+                <li>• 4 cloves garlic, minced</li>
+                <li>• 2 tbsp fresh rosemary, chopped</li>
+                <li>• 2 tbsp fresh thyme, chopped</li>
+                <li>• ¼ cup olive oil</li>
+                <li>• Salt and black pepper to taste</li>
+              </ul>
+              
+              <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Instructions:</h4>
+              <ol style="margin-left: 1.5rem; margin-bottom: 1rem;">
+                <li>Mix lemon juice, garlic, herbs, and olive oil in a bowl.</li>
+                <li>Place chicken in a large dish and pour marinade over.</li>
+                <li>Cover and refrigerate for at least 2 hours (or overnight).</li>
+                <li>Preheat grill to medium-high heat.</li>
+                <li>Remove chicken from marinade and season with salt and pepper.</li>
+                <li>Grill chicken for 6-7 minutes per side until cooked through.</li>
+                <li>Rest for 5 minutes before serving.</li>
+              </ol>
+              
+              <p><strong>Pro Tip:</strong> Use a meat thermometer (165°F/74°C) to ensure perfect doneness.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe 3: Vegetable Stir-Fry -->
+        <div class="recipe-card" id="stir-fry">
+          <div class="recipe-card-image">
+            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #d4f1d4 0%, #f0ebe5 100%); display: flex; align-items: center; justify-content: center; color: #999;">
+              [Stir-fry Image]
+            </div>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Quick Vegetable Stir-Fry</h3>
+            <div class="recipe-meta">
+              <span>⏱️ 15 mins</span>
+              <span>👥 3 servings</span>
+              <span>⭐ Easy</span>
+            </div>
+            <p>Quick and colorful stir-fry with seasonal vegetables. Perfect for a quick, healthy meal with rice or noodles.</p>
+            <a href="#" onclick="toggleRecipeDetails(event)">View Full Recipe →</a>
+            
+            <div class="recipe-details" style="display: none; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #eee;">
+              <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Ingredients:</h4>
+              <ul style="list-style: none; margin-bottom: 1.5rem;">
+                <li>• 2 cups mixed vegetables (bell pepper, broccoli, carrots)</li>
+                <li>• 3 cloves garlic, minced</li>
+                <li>• 1 tbsp fresh ginger, grated</li>
+                <li>• 3 tbsp soy sauce</li>
+                <li>• 2 tbsp vegetable oil</li>
+                <li>• 1 tsp sesame oil</li>
+                <li>• Salt and pepper to taste</li>
+                <li>• Cooked rice or noodles for serving</li>
+              </ul>
+              
+              <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Instructions:</h4>
+              <ol style="margin-left: 1.5rem; margin-bottom: 1rem;">
+                <li>Heat vegetable oil in a large wok or skillet over high heat.</li>
+                <li>Add garlic and ginger, stir-fry for 30 seconds.</li>
+                <li>Add vegetables and stir-fry for 5-7 minutes until tender-crisp.</li>
+                <li>Pour in soy sauce and sesame oil, toss well.</li>
+                <li>Season with salt and pepper to taste.</li>
+                <li>Serve over rice or noodles immediately.</li>
+              </ol>
+              
+              <p><strong>Pro Tip:</strong> Prep all ingredients before cooking - stir-frying happens fast!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe 4: Chocolate Chip Cookies -->
+        <div class="recipe-card">
+          <div class="recipe-card-image">
+            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #ffe6cc 0%, #f0ebe5 100%); display: flex; align-items: center; justify-content: center; color: #999;">
+              [Cookies Image]
+            </div>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Homemade Chocolate Chip Cookies</h3>
+            <div class="recipe-meta">
+              <span>⏱️ 25 mins</span>
+              <span>👥 12 cookies</span>
+              <span>⭐ Medium</span>
+            </div>
+            <p>Classic homemade cookies with melty chocolate chips. Perfect for dessert or a sweet snack anytime.</p>
+            <a href="#" onclick="toggleRecipeDetails(event)">View Full Recipe →</a>
+            
+            <div class="recipe-details" style="display: none; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #eee;">
+              <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Ingredients:</h4>
+              <ul style="list-style: none; margin-bottom: 1.5rem;">
+                <li>• 225g butter, softened</li>
+                <li>• 150g brown sugar</li>
+                <li>• 100g granulated sugar</li>
+                <li>• 2 large eggs</li>
+                <li>• 2 tsp vanilla extract</li>
+                <li>• 280g all-purpose flour</li>
+                <li>• 1 tsp baking soda</li>
+                <li>• 1 tsp salt</li>
+                <li>• 340g chocolate chips</li>
+              </ul>
+              
+              <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Instructions:</h4>
+              <ol style="margin-left: 1.5rem; margin-bottom: 1rem;">
+                <li>Preheat oven to 375°F (190°C).</li>
+                <li>Cream butter and sugars until fluffy (2-3 minutes).</li>
+                <li>Beat in eggs and vanilla extract.</li>
+                <li>In another bowl, mix flour, baking soda, and salt.</li>
+                <li>Combine wet and dry ingredients until just mixed.</li>
+                <li>Fold in chocolate chips.</li>
+                <li>Drop spoonfuls onto baking sheet.</li>
+                <li>Bake for 9-11 minutes until golden brown.</li>
+              </ol>
+              
+              <p><strong>Pro Tip:</strong> Don't overbake! Cookies continue cooking after removal from oven.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe 5: Grilled Fish -->
+        <div class="recipe-card">
+          <div class="recipe-card-image">
+            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #cce5ff 0%, #f0ebe5 100%); display: flex; align-items: center; justify-content: center; color: #999;">
+              [Fish Image]
+            </div>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Grilled Salmon with Asparagus</h3>
+            <div class="recipe-meta">
+              <span>⏱️ 25 mins</span>
+              <span>👥 4 servings</span>
+              <span>⭐ Easy</span>
+            </div>
+            <p>Healthy grilled salmon fillet with roasted asparagus. A nutritious and elegant dinner for any occasion.</p>
+            <a href="#" onclick="toggleRecipeDetails(event)">View Full Recipe →</a>
+            
+            <div class="recipe-details" style="display: none; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #eee;">
+              <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Ingredients:</h4>
+              <ul style="list-style: none; margin-bottom: 1.5rem;">
+                <li>• 4 salmon fillets (150g each)</li>
+                <li>• 1 bunch fresh asparagus</li>
+                <li>• 3 tbsp olive oil</li>
+                <li>• 2 cloves garlic, minced</li>
+                <li>• Juice of 1 lemon</li>
+                <li>• Salt and black pepper to taste</li>
+                <li>• Fresh dill (optional)</li>
+              </ul>
+              
+              <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Instructions:</h4>
+              <ol style="margin-left: 1.5rem; margin-bottom: 1rem;">
+                <li>Preheat grill to medium-high heat.</li>
+                <li>Toss asparagus with 1 tbsp oil, salt, and pepper.</li>
+                <li>Brush salmon with remaining oil and season with salt and pepper.</li>
+                <li>Grill salmon for 4-5 minutes per side.</li>
+                <li>Grill asparagus for 3-4 minutes, turning occasionally.</li>
+                <li>Drizzle with lemon juice and serve hot.</li>
+              </ol>
+              
+              <p><strong>Pro Tip:</strong> Don't move the salmon while cooking - let it develop a nice crust!</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recipe 6: Minestrone Soup -->
+        <div class="recipe-card">
+          <div class="recipe-card-image">
+            <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #ffcccc 0%, #f0ebe5 100%); display: flex; align-items: center; justify-content: center; color: #999;">
+              [Soup Image]
+            </div>
+          </div>
+          <div class="recipe-card-body">
+            <h3>Italian Minestrone Soup</h3>
+            <div class="recipe-meta">
+              <span>⏱️ 40 mins</span>
+              <span>👥 6 servings</span>
+              <span>⭐ Easy</span>
+            </div>
+            <p>Hearty Italian vegetable soup with pasta. Warm, comforting, and perfect for any day of the week.</p>
+            <a href="#" onclick="toggleRecipeDetails(event)">View Full Recipe →</a>
+            
+            <div class="recipe-details" style="display: none; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #eee;">
+              <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Ingredients:</h4>
+              <ul style="list-style: none; margin-bottom: 1.5rem;">
+                <li>• 2 tbsp olive oil</li>
+                <li>• 1 onion, diced</li>
+                <li>• 3 carrots, chopped</li>
+                <li>• 3 celery stalks, chopped</li>
+                <li>• 4 cloves garlic, minced</li>
+                <li>• 2 cans diced tomatoes (400g each)</li>
+                <li>• 6 cups vegetable broth</li>
+                <li>• 1 can cannellini beans (400g)</li>
+                <li>• 100g pasta</li>
+                <li>• Salt and pepper to taste</li>
+              </ul>
+              
+              <h4 style="color: #2c3e50; margin-bottom: 0.8rem;">Instructions:</h4>
+              <ol style="margin-left: 1.5rem; margin-bottom: 1rem;">
+                <li>Heat olive oil in a large pot over medium heat.</li>
+                <li>Sauté onion, carrots, and celery for 5 minutes.</li>
+                <li>Add garlic and cook for 1 minute.</li>
+                <li>Add tomatoes and broth, bring to a boil.</li>
+                <li>Add beans and pasta, simmer for 15-20 minutes.</li>
+                <li>Season with salt and pepper to taste.</li>
+              </ol>
+              
+              <p><strong>Pro Tip:</strong> Add fresh basil and Parmesan cheese before serving!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="container">
+    <div class="newsletter-section">
+      <h2>Get Fresh Recipes Weekly</h2>
+      <p>Subscribe to our newsletter for exclusive recipes and cooking tips.</p>
+      <form class="newsletter-form">
+        <div class="form-group">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit">Subscribe</button>
+        </div>
+        <div class="form-message"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Recipe Kitchen</h4>
+        <p>Your go-to destination for simple, delicious recipes and cooking techniques.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="recipes.html">Recipes</a></li>
+          <li><a href="guide.html">How-To Guide</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Subscribe</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Recipe Kitchen. All rights reserved. | Crafted with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    function toggleRecipeDetails(e) {
+      e.preventDefault();
+      const details = e.target.closest('.recipe-card').querySelector('.recipe-details');
+      if (details) {
+        details.style.display = details.style.display === 'none' ? 'block' : 'none';
+        e.target.textContent = details.style.display === 'none' ? 'View Full Recipe →' : 'Hide Recipe';
+      }
+    }
+  </script>
+</body>
+</html>
